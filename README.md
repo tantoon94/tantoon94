@@ -1,6 +1,8 @@
 ## Hi there 👋
 # 💫 About Me:
-I'm currently a CE student at CASA.<br>I'm quite new to coding and am in the process of learning. <br>I'm very interested in finding the relationship between space and social behaviour and anything that drives action in spatial environments.<br>A fun fact about me is that I love watching cartoons and love the colour GREEN; I'm also a big fan of grapefruits!
+I am a Connected Systems Analyst, Spatial Technologist, and Architectural Specialist with a passion for creating intelligent environments that enhance human experiences. My academic foundation combines architecture with computational design, giving me a unique perspective on how technology can transform our built environment.
+
+With expertise spanning from traditional architectural practice to cutting-edge spatial technologies, I work at the intersection of design, data, and innovation. My approach integrates spatial analysis methodologies with IoT systems, artificial intelligence, and immersive technologies to develop solutions that are not only technically sophisticated but also human-centered and contextually responsive.
 
 
 ## 🌐 Socials:
