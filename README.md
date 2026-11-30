@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-I am a Digital twin Specialist, Spatial analyst, and Architect with a passion for creating intelligent environments that enhance human experiences. My academic foundation combines architecture with computational design, giving me a unique perspective on how technology can transform our built environment.
+I am a Digital Twin Specialist, Spatial Analyst, and Architect with a passion for creating intelligent environments that enhance human experiences. My academic foundation combines architecture with computational design, giving me a unique perspective on how technology can transform our built environment.
 
 With expertise spanning from traditional architectural practice to cutting-edge spatial technologies, I work at the intersection of design, data, and innovation. My approach integrates spatial analysis methodologies with IoT systems, artificial intelligence, and immersive technologies to develop solutions that are not only technically sophisticated but also human-centered and contextually responsive.
 
